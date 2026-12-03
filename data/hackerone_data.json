@@ -179925,7 +179925,7 @@
     "name": "Razorpay",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 42,
+    "response_efficiency_percentage": 44,
     "submission_state": "open",
     "url": "https://hackerone.com/razorpay",
     "website": "https://razorpay.com",
@@ -345950,7 +345950,7 @@
     "name": "Freshworks ",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 71,
+    "response_efficiency_percentage": 72,
     "submission_state": "open",
     "url": "https://hackerone.com/freshworks",
     "website": "https://www.freshworks.com/",
@@ -462418,7 +462418,7 @@
     "name": "GoCardless Bug Bounty Program",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 83,
+    "response_efficiency_percentage": 84,
     "submission_state": "open",
     "url": "https://hackerone.com/gocardless_bbp",
     "website": "https://gocardless.com",
@@ -462524,6 +462524,17 @@
           "max_severity": "low"
         },
         {
+          "asset_identifier": "gc4x-api-sandbox.gocardless.com",
+          "asset_type": "URL",
+          "availability_requirement": "medium",
+          "confidentiality_requirement": "medium",
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "The API powering the GC4X application - a GC integration with Xero. Users are managed through Merchant Dashboard (manage-sandbox.gocardless.com), but have only 2 user roles, so read_write and admin in MD are both read_write in GC4X. A Xero test account is required for testing, but Xero itself MUST NOT be tested, because it is not related to GC.",
+          "integrity_requirement": "medium",
+          "max_severity": "high"
+        },
+        {
           "asset_identifier": "http://sso-demo.gocardless-staging.io",
           "asset_type": "URL",
           "availability_requirement": "none",
@@ -462621,6 +462632,17 @@
           "instruction": "Our public-facing content, without authenticated access to sensitive information related to merchants or payers.",
           "integrity_requirement": "low",
           "max_severity": "low"
+        },
+        {
+          "asset_identifier": "xero-sandbox.gocardless.com",
+          "asset_type": "URL",
+          "availability_requirement": "low",
+          "confidentiality_requirement": "low",
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "GoCardless integration with Xero (GC4X). Users and permissions are managed through the Merchant Dashboard application (manage-sandbox.gocardless). ReadOnly users cannot access GC4X; ReadWrite and Admin users have the same level of access on GC4X. A Xero test account is also required to access this application, but Xero itself is out of scope for testing, as it is not related to GC.",
+          "integrity_requirement": "low",
+          "max_severity": "medium"
         }
       ],
       "out_of_scope": [
@@ -462680,14 +462702,14 @@
           "max_severity": "none"
         },
         {
-          "asset_identifier": "gc4x-api-sandbox.gocardless.com",
-          "asset_type": "URL",
-          "availability_requirement": "medium",
-          "confidentiality_requirement": "medium",
+          "asset_identifier": "gc4x-api.gocardless.com",
+          "asset_type": "API",
+          "availability_requirement": "not_defined",
+          "confidentiality_requirement": "not_defined",
           "eligible_for_bounty": false,
           "eligible_for_submission": false,
-          "instruction": "GC4X users are managed either as Merchant Dashboard (manage-sandbox.gocardless.com) users or with username and password. Read_only Dashboard users don't have access to GC4X, while read_write and admin preserve their permissions. Users who already have a username and password outside of Merchant Dashboard should be able to log in, but no new users should be able to create a username and password not tied to a Merchant Dashboard account.",
-          "integrity_requirement": "medium",
+          "instruction": "",
+          "integrity_requirement": "not_defined",
           "max_severity": "none"
         },
         {
@@ -462853,17 +462875,6 @@
           "eligible_for_submission": false,
           "instruction": "This is our Zendesk instance. However, it is not under our control, and vulnerabilities should reported directly to Zendesk. If you think there is an issue that is caused specifically by our implementation of Zendesk that is not present in other instances, do let us know, and we can consider issuing a reward.",
           "integrity_requirement": null,
-          "max_severity": "none"
-        },
-        {
-          "asset_identifier": "xero-sandbox.gocardless.com",
-          "asset_type": "URL",
-          "availability_requirement": "low",
-          "confidentiality_requirement": "medium",
-          "eligible_for_bounty": false,
-          "eligible_for_submission": false,
-          "instruction": "GoCardless integration with Xero (GC4X). Users and permissions are managed through the Dashboard application (manage.gocardless). ReadOnly users cannot access GC4X; ReadWrite and Admin users have the same level of access on GC4X.",
-          "integrity_requirement": "low",
           "max_severity": "none"
         },
         {
@@ -492745,7 +492756,7 @@
     "name": "Plaid",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 85,
+    "response_efficiency_percentage": 84,
     "submission_state": "open",
     "url": "https://hackerone.com/plaid",
     "website": "https://plaid.com",
@@ -503101,7 +503112,7 @@
     "name": "Priceline",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 79,
+    "response_efficiency_percentage": 80,
     "submission_state": "open",
     "url": "https://hackerone.com/priceline",
     "website": "http://www.priceline.com/",
