@@ -19224,7 +19224,7 @@
     "name": "Hexagon-VDP",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 74,
+    "response_efficiency_percentage": 71,
     "submission_state": "open",
     "url": "https://hackerone.com/hexagon_vdp",
     "website": "http://hexagon.com",
@@ -26445,7 +26445,7 @@
     "name": "Coupang",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 88,
+    "response_efficiency_percentage": 89,
     "submission_state": "open",
     "url": "https://hackerone.com/coupang",
     "website": "",
@@ -36336,7 +36336,7 @@
     "name": "Penn Entertainment",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 78,
+    "response_efficiency_percentage": 80,
     "submission_state": "open",
     "url": "https://hackerone.com/penn_entertainment",
     "website": "https://www.pennentertainment.com/",
@@ -108775,7 +108775,7 @@
     "name": "Modern Treasury",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 60,
+    "response_efficiency_percentage": 61,
     "submission_state": "open",
     "url": "https://hackerone.com/modern_treasury",
     "website": "https://moderntreasury.com",
@@ -470318,7 +470318,7 @@
     "name": "Instacart",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 78,
+    "response_efficiency_percentage": 77,
     "submission_state": "open",
     "url": "https://hackerone.com/instacart",
     "website": "https://instacart.com",
@@ -472606,7 +472606,40 @@
           "confidentiality_requirement": "not_defined",
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
-          "instruction": "Native is Urban Company's smart-appliance business: smart locks, RO water purifiers and smart ACs, set up and controlled through the Urban Company customer app.\n\nIn scope: appliance flows in the Urban Company app, appliance APIs on www.urbancompany.com/api/*.\n\nOut of scope: hardware teardown, firmware extraction, and any physical attack on a device. Test only on devices you own. You must not interact with another customer's device.\n\nSeverity examples: unlocking or controlling another customer's smart lock remotely, without their involvement, is Critical.",
+          "instruction": "Native is Urban Company's smart-appliance business: smart locks, RO water purifiers and smart ACs, set up and controlled through the Urban Company customer app.\n\nIn scope: appliance flows in the Urban Company app, appliance APIs on www.urbancompany.com/api/*.\n\nOut of scope: Physical attack on a device. Test only on devices you own. You must not interact with another customer's device.\n\nSeverity examples: unlocking or controlling another customer's smart lock remotely, without their involvement, is Critical.",
+          "integrity_requirement": "not_defined",
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "Tier 1",
+          "asset_type": "OTHER",
+          "availability_requirement": "not_defined",
+          "confidentiality_requirement": "not_defined",
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": "not_defined",
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "Tier 2",
+          "asset_type": "OTHER",
+          "availability_requirement": "not_defined",
+          "confidentiality_requirement": "not_defined",
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
+          "integrity_requirement": "not_defined",
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "Tier 3",
+          "asset_type": "OTHER",
+          "availability_requirement": "not_defined",
+          "confidentiality_requirement": "not_defined",
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": null,
           "integrity_requirement": "not_defined",
           "max_severity": "critical"
         },
@@ -472661,7 +472694,7 @@
           "confidentiality_requirement": null,
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
-          "instruction": "www.urbancompany.com is our main and critical domain. Most of our traffic routes through urbanclap.com. Other subdomains mentioned in scope are for internal purpose and either are password protected or Google auth protected. We do not wish anyone to login to mentioned domains and hence they are critical for us to find vulnerabilities in.\n\n**partner.urbancompany.com is one of the critical subdomains within this asset.**\n\nTesting Directions:\n* A user can Sign Up using his phone number and email ID from the website home page or app. Do ensure that you are reachable on the mobile number that you shall use to register with us. While creating account reporters should use their own HackerOne email address like [handle]@wearehackerone.com",
+          "instruction": "www.urbancompany.com is our main and critical domain. Most of our traffic routes through urbanclap.com. Other subdomains mentioned in scope are for internal purpose and either are password protected or Google auth protected. We do not wish anyone to login to mentioned domains and hence they are critical for us to find vulnerabilities in.\n\nTesting Directions:\n* A user can Sign Up using his phone number and email ID from the website home page or app. Do ensure that you are reachable on the mobile number that you shall use to register with us. While creating account reporters should use their own HackerOne email address like [handle]@wearehackerone.com",
           "integrity_requirement": null,
           "max_severity": "critical"
         }
@@ -472674,7 +472707,7 @@
           "confidentiality_requirement": null,
           "eligible_for_bounty": false,
           "eligible_for_submission": false,
-          "instruction": "Examples of out-of-scope subdomains include but not limited to:\n- careers.urbancompany.com\n- careers.urbanclap.com\n- blog.urbancompany.com\n- blog.urbanclap.com\n- sherlock.urbanclap.com\n- sherlock.urbancompany.com \n- ops.urbanclap.com \n- ops.urbancompany.com\n- configs.urbanclap.com\n- configs.urbancompany.com\n- jarvis.urbanclap.com\n- jarvis.urbancompany.com\n- pro.urbanclap.com\n- dev*.urbanclap.com\n- All staging and dev subdomains",
+          "instruction": "Examples of out-of-scope subdomains include but not limited to:\n- careers.urbancompany.com\n- careers.urbanclap.com\n- blog.urbancompany.com\n- blog.urbanclap.com\n- sherlock.urbanclap.com\n- sherlock.urbancompany.com\n- ops.urbanclap.com\n- ops.urbancompany.com\n- configs.urbanclap.com\n- configs.urbancompany.com\n- jarvis.urbanclap.com\n- jarvis.urbancompany.com\n- pro.urbanclap.com\n- dev*.urbanclap.com\n- Active testing of staging and dev subdomains. Passive findings on non-production hosts (found without active testing) are accepted under Tier 3.",
           "integrity_requirement": null,
           "max_severity": "none"
         }
@@ -486608,7 +486641,7 @@
     "name": "Sony",
     "offers_bounties": false,
     "offers_swag": true,
-    "response_efficiency_percentage": 93,
+    "response_efficiency_percentage": 94,
     "submission_state": "open",
     "url": "https://hackerone.com/sony",
     "website": "http://www.sony.com",
@@ -491438,6 +491471,105 @@
           "eligible_for_bounty": false,
           "eligible_for_submission": false,
           "instruction": "",
+          "integrity_requirement": null,
+          "max_severity": "none"
+        }
+      ]
+    }
+  },
+  {
+    "allows_bounty_splitting": false,
+    "average_time_to_bounty_awarded": null,
+    "average_time_to_first_program_response": 36.0,
+    "average_time_to_report_resolved": 93.0,
+    "handle": "weblate",
+    "id": 0,
+    "managed_program": false,
+    "name": "Weblate",
+    "offers_bounties": false,
+    "offers_swag": false,
+    "response_efficiency_percentage": 94,
+    "submission_state": "open",
+    "url": "https://hackerone.com/weblate",
+    "website": "https://weblate.org/",
+    "targets": {
+      "in_scope": [
+        {
+          "asset_identifier": "hosted.weblate.org",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": "Use https://hosted.weblate.org/projects/sandbox/ for testing. Only interact with accounts you own or have explicit permission to use. Follow the program's testing rules.",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://github.com/WeblateOrg/docker",
+          "asset_type": "SOURCE_CODE",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": "Includes the Weblate Docker container source and published container images. Operator-supplied environment variables, container arguments, and mounted configuration are trusted deployment inputs; their ability to configure the deployment is not itself a vulnerability.",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://github.com/WeblateOrg/translation-finder",
+          "asset_type": "SOURCE_CODE",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": "",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://github.com/WeblateOrg/weblate",
+          "asset_type": "SOURCE_CODE",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": "Includes Weblate source code and published Weblate release artifacts. Evaluate findings against the threat model for the affected release: https://docs.weblate.org/en/latest/security/threat-model.html",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://github.com/WeblateOrg/website",
+          "asset_type": "SOURCE_CODE",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": "",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://github.com/WeblateOrg/wlc",
+          "asset_type": "SOURCE_CODE",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": "Evaluate findings against the Weblate Client threat model: https://github.com/WeblateOrg/wlc/blob/main/THREAT_MODEL.md",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "asset_identifier": "hg.weblate.org",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "This site has intentional setup this way to allow mercurial client to clone the repository.",
           "integrity_requirement": null,
           "max_severity": "none"
         }
