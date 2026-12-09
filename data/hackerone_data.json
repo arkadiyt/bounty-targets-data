@@ -928,7 +928,7 @@
     "name": "Smartsheet (VDP)",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 79,
+    "response_efficiency_percentage": 80,
     "submission_state": "open",
     "url": "https://hackerone.com/smartsheet_vdp",
     "website": "http://www.smartsheet.com",
@@ -17023,6 +17023,17 @@
     "targets": {
       "in_scope": [
         {
+          "asset_identifier": "*.sip.*.twilio.com",
+          "asset_type": "WILDCARD",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
           "asset_identifier": "1console.twilio.com",
           "asset_type": "URL",
           "availability_requirement": null,
@@ -17030,6 +17041,17 @@
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
           "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "Any host/web property verified to be owned by Twilio et al.",
+          "asset_type": "OTHER",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "",
           "integrity_requirement": null,
           "max_severity": "critical"
         },
@@ -17052,6 +17074,17 @@
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
           "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "api.segment.io",
+          "asset_type": "API",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "",
           "integrity_requirement": null,
           "max_severity": "critical"
         },
@@ -17085,6 +17118,28 @@
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
           "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "api.twilio.com",
+          "asset_type": "API",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "app.segment.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "",
           "integrity_requirement": null,
           "max_severity": "critical"
         },
@@ -17547,6 +17602,17 @@
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
           "instruction": null,
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "static*.twilio.com",
+          "asset_type": "WILDCARD",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "",
           "integrity_requirement": null,
           "max_severity": "critical"
         },
@@ -74500,7 +74566,7 @@
     "name": "Inter & Co. VDP",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 57,
+    "response_efficiency_percentage": 63,
     "submission_state": "open",
     "url": "https://hackerone.com/interco_vdp",
     "website": "https://inter.co",
@@ -108703,6 +108769,72 @@
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
           "instruction": "Otherside Discord Server\nCanary Channel ID: 999375944731082923",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "assets.mudwater.bayc.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "Mudwater asset and metadata host.",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://etherscan.io/address/0x1be98ff2d1fb66abcb9809c6dc90dede1f97eec8",
+          "asset_type": "SMART_CONTRACT",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "MudwaterTotems (Ethereum, upgradeable proxy).",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://solscan.io/account/EqZsuigVt4YweyZSHA3Li5FncMjy5g9UTvHsugVkRTUc",
+          "asset_type": "SMART_CONTRACT",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "Mudwater Redeem program (Solana).",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "https://solscan.io/account/bjZijVLWbQe315tf7q1dNbNx7JxEw4jyPpC3EQjMeSD",
+          "asset_type": "SMART_CONTRACT",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "Mudwater main program (Solana).",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "mudwater.bayc.com",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "Mudwater game site and /v1 API: wallet sign-in, claims, rips, conversions, redeem.",
+          "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "mudwater.game",
+          "asset_type": "URL",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "Redirects to mudwater.bayc.com.",
           "integrity_requirement": null,
           "max_severity": "critical"
         }
@@ -180060,7 +180192,7 @@
     "name": "Blend Labs",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 91,
+    "response_efficiency_percentage": 92,
     "submission_state": "open",
     "url": "https://hackerone.com/blend-labs",
     "website": "https://blend.com",
@@ -487501,7 +487633,7 @@
     "name": "Autodesk",
     "offers_bounties": false,
     "offers_swag": true,
-    "response_efficiency_percentage": 90,
+    "response_efficiency_percentage": 89,
     "submission_state": "open",
     "url": "https://hackerone.com/autodesk",
     "website": "https://www.autodesk.com/trust/overview",
