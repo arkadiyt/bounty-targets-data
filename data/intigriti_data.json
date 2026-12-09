@@ -219,79 +219,6 @@
     }
   },
   {
-    "id": "badcb3b0-34be-4bd1-9186-7678aa5b5d17",
-    "name": "Allegro",
-    "company_handle": "allegro",
-    "handle": "allegrobugbounty",
-    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 100,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 4000,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.cz.allegrosandbox.pl",
-          "description": "Allegro sandbox environment for the Czech Republic.",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.pl.allegrosandbox.pl",
-          "description": "The main sandbox environment that replicates Allegro production. For more information please visit [developer website](https://developer.allegro.pl/tutorials/basic-information-VL6YelvVKTn#test-environment).",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.sk.allegrosandbox.pl",
-          "description": "Allegro sandbox environment for Slovakia.",
-          "impact": "Tier 2"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.cz",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.pl",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegro.sk",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.allegrogroup.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "Any production website owned by Allegro not listed in Domains",
-          "description": null,
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "611efbaa-333e-4b7c-a3c0-89665abd3fe3",
     "name": "Altera",
     "company_handle": "altera",
@@ -5352,6 +5279,54 @@
           "impact": "Out of scope"
         }
       ]
+    }
+  },
+  {
+    "id": "0bcc2455-bd63-490b-b725-890a93a1c678",
+    "name": "Fing Bug Bounty Program",
+    "company_handle": "lansweeper",
+    "handle": "fing",
+    "url": "https://www.intigriti.com/programs/lansweeper/fing/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 50,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 3500,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "service.fing.com",
+          "description": "Our public cloud API for Device Recognition which can be requested on our website: https://app.fing.com/internet/business/devrecog/trial.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "app.fing.com",
+          "description": "The Fing web application that gives you an overview of all monitored networks",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "Fing desktop",
+          "description": "The free Fing App to identify connected devices, troubleshoot network and device issues, detect network intruders and run Wi-Fi and internet speed tests anywhere. It can be downloaded here: http://app.fing.com/app",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "www.fing.com*",
+          "description": "Always use \"intigriti.me\" address for any web form",
+          "impact": "No Bounty"
+        }
+      ],
+      "out_of_scope": []
     }
   },
   {
