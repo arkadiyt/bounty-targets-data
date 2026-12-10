@@ -10084,6 +10084,85 @@
     }
   },
   {
+    "id": "64f80113-969e-4c55-9649-8a044487941c",
+    "name": "PDQ bug bounty program",
+    "company_handle": "pdq",
+    "handle": "pdqcomprivate",
+    "url": "https://www.intigriti.com/programs/pdq/pdqcomprivate/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 50,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 3500,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "https://auth2.pdq.com/",
+          "description": "Production environment for our authentication tool — please take care not to disrupt any services when testing",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://library.pdq.com/",
+          "description": "Production environment for our Package Library — please take care not to disrupt any services when testing",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://portal.pdq.com/",
+          "description": "Production environment for our billing portal — please take care not to disrupt any services when testing",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://app.pdq.com/",
+          "description": "Production environment for our PDQ Connect — please take care not to disrupt any services when testing",
+          "impact": "Tier 3"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "url",
+          "endpoint": "https://a.simplemdm.com/",
+          "description": "Production environment for SimpleMDM — please take care not to disrupt any services when testing",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "https://*.pdq.com/",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "https://*.pdq.tools/",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "https://*.simplemdm.com/ ",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "https://*.smartdeploy.com/ ",
+          "description": null,
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
     "id": "9ef59fe8-d021-4d23-9521-0d7d01da03ee",
     "name": "PeopleCert VDP",
     "company_handle": "peoplecert",
@@ -10731,6 +10810,343 @@
         }
       ],
       "out_of_scope": []
+    }
+  },
+  {
+    "id": "6c8455c8-66b7-4360-bc6d-45b854c6fa85",
+    "name": "Posti Bug Bounty ",
+    "company_handle": "posti",
+    "handle": "postibugbounty",
+    "url": "https://www.intigriti.com/programs/posti/postibugbounty/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 100,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 2000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "rebl-ai-webchat-postikuori.azurewebsites.net",
+          "description": "Management application for the Envelope Store AI bot",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.postikuori.posti.fi",
+          "description": "Backend service for the Envelope Store.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "cms.postikuori.posti.fi",
+          "description": "Envelope Store content management system.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "admin.postikuori.posti.fi",
+          "description": "Management application for the Envelope Store.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "iamapp.postikuori.posti.fi",
+          "description": "UI application for the Envelope Store IAM.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "iam.postikuori.posti.fi",
+          "description": "Identity and access management (IAM) service for the Envelope Store.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "etavarasto.posti.fi",
+          "description": "A storage service that makes storing people's belongings easy. Posti picks up items from people's home, stores them securely and delivers them back whenever needed.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "postikuori.posti.fi",
+          "description": "Posti envelope store where customers can explore, design and order prepaid envelopes.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "logout.id.posti.fi",
+          "description": "This service implements single logout functionality.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "mfa.posti.fi",
+          "description": "Posti MFA solution for consumer users.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "id.posti.fi",
+          "description": "The service acts as an IdP broker between the main IdP (todentaminen.posti.fi) and other Posti B2B applications (such as kontakti.posti.fi).",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "orgadmin-ext.prd.account.posticloud.fi",
+          "description": "This is a user management service for B2B users published as part of the OmaPosti Pro service (pro.posti.fi), so authentication occurs via OmaPosti Pro. The organization main users can invite new users to their organization and manage existing users’ access rights to Posti’s business services.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "developer.posti.com",
+          "description": "Posti Developer Portal where developers can explore and consume Posti APIs.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.posti.se",
+          "description": "Posti Swedish website describing Posti logistics and delivery services in Sweden.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "yritysmuutto.posti.fi",
+          "description": "Web-based system for address change requests for corporate customers.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "ios",
+          "endpoint": "410789057",
+          "description": "OmaPosti application that can be downloaded from the App Store",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.posti.fi",
+          "description": "Posti APIs descriptions and tutorials to send parcel and mail data, track parcels, interface to warehouse and dropshipping services.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "auth-service.posti.fi",
+          "description": "Authentication service to handle the integration with One Account (a multi-application IAM service for consumer and business customers).\n\nThe user goes to https://oma.posti.fi, he's directed to auth-service.posti.fi which creates the user tokens for OmaPosti, then goes back to oma.posti.fi and from there to todentaminen.posti.fi for the user login",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "cdn.posti.fi",
+          "description": "Common CDN to share assets and libraries within Posti web related services",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "connect.posti.fi",
+          "description": "Load balancer for a Posti integration environment (a platform for integrating several Posti internal and external systems)",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "console.posti.com",
+          "description": "The Console is an interface for maintaining electronic documents stored in the company repository system. The customers can view, download and delete the stored documents (eInvoices, orders etc documents).",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "elma.elma.fi",
+          "description": "This is an SFTP server by which Posti customers send documents, invoices and other data to Posti.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "android",
+          "endpoint": "fi.itella.posti.android",
+          "description": "OmaPosti application that can be downloaded from Google Play store",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "gateway.posti.fi",
+          "description": "Integration service built on the Amazon API Gateway service that provides public endpoints for third parties that want to use Posti APIs.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://kontakti.posti.fi",
+          "description": "Marketing services for business customers",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://my.account.posti.fi",
+          "description": "My Account is a component of One Account, that is an application where the end-users can manage their user account. The application also hosts the registration form for new corporate users.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://my.smartposti.ee/",
+          "description": "Smartposti Estonia website for sending and returning parcels.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://my.smartposti.lt",
+          "description": "Smartposti Lithuania website for sending and returning parcels.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://my.smartposti.lv",
+          "description": "Smartposti Latvia website for sending and returning parcels.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://oma.posti.fi/",
+          "description": "With OmaPosti you can track your parcels in real time and receive your letters and invoices immediately. Invoice payment is also easy.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://printerdriver.posti.com/",
+          "description": "Printer Driver provides a simple way for customers to print and send their letters using a virtual printer and web user interface.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://pro.posti.fi",
+          "description": "With OmaPosti Pro, business customers can send parcels, freight and letters, print out address labels, track deliveries, manage their address book, business account, user rights, access reports regarding posting volumes, geographic distribution, CSAT and customer feedback.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://quicksight.aws.amazon.com",
+          "description": "Aditro Logistics provides inventory, warehousing and logistics services to customers, for example inbound deliveries, storage, picking and packing. The Customer Portal is an online service for Aditro customers to access their data and see the statuses of the logistics processes.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://shop.posti.fi",
+          "description": "Webshop for buying stamps, philatelic items, envelopes, postcards, packaging materials and even order a letter from Santa Claus.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://tuleasiakkaaksi.posti.fi",
+          "description": "Digital onboarding: a service for small and medium-sized Finnish companies that want to send domestic shipments and therefore become a Posti contract customer in a quick and easy way.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://www.posti.fi",
+          "description": "Posti main Finland website for tracking, sending, returning parcels, sending letters and postcards. And also for business services such parcels and logistics, letters and publications, marketing and other services.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://www.smartposti.ee",
+          "description": "Smartposti Estonia website offering postal services to private and business customers",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://www.smartposti.lt",
+          "description": "Smartposti Lithuania website offering postal services to private and business customers",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://www.smartposti.lv",
+          "description": "Smartposti Latvia website offering postal services to private and business customers",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://www.webproteus.com/lpro-web/login",
+          "description": "Material management and warehouse management system (WMS) solutions.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://yrityksennoutopiste.posti.fi",
+          "description": "Service for Posti corporate customers. Posti provides the software for managing the customers webshop orders when their customers (mostly consumers)  choose the \"pick up from store\" option. The service provides parcel receiving and shelling functionalities in the customer's store and when the shipment has the \"received\" status in the store, the consumer will get a notification for picking it from the store's pick up point. The service can also be used for returning parcels and uncollected parcels.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "jakelu.posti.fi",
+          "description": "Dialogue UI is a user-facing service that provides Posti the possibility to interact with its customers regarding parcel receiving functionalities related to shipments\n\nStart from within the OmaPosti application (web or mobile) and access any of the parcel receiving functionalities (payments, options such as delivery time and method, follow the parcel delivery in real time, provide feedback about the received parcel, do the customs clearance)",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "netposti.fi",
+          "description": "Electronic mailbox and archive for consumers (OmaPosti invoices and letters).",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "nextshipping.posti.fi",
+          "description": "Service for printing parcel, freight and postal shipment documents. \n\nStart from OmaPosti Pro application by entering the sending details and choosing the delivery method; or, in case of an online store where Posti delivery options have been added to the store checkout, the online store calls Posti OAuth-service, then OAuth returns a token to the online store and then the online store makes a request to NextShipping API and passes the token along the request",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "partnerselfservice.posti.fi",
+          "description": "Front-end UI of the Posti Service Network Directory that allows Posti partners to send updates to the that service regarding opening hours information and contact details of the postal outlet.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "picc.posti.fi",
+          "description": "Service for sending www.posti.fi webforms data to SalesForce CRM.\n\nStart from www.posti.fi and send forms such as a claim for compensation  https://www.posti.fi/en/customer-support/receiving/claims, a purchase order number order https://www.posti.fi/en/customer-support/company-information/invoicing-and-changing/purchase-order-number, a change of invoicing address  https://www.posti.fi/en/customer-support/company-information/invoicing-and-changing/change-of-invoicing-address",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "posti.com",
+          "description": "Website describing Posti as a company and its services.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "tnt.posti.com",
+          "description": "A tracking system where external and internal users can follow the progress of specific service flows. External customers can find information on their material via the UI.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "todentaminen.posti.fi",
+          "description": "Main IdP for Posti users that offers Single Sign On services to different Posti services. One Account is a service which consists of several different applications. Together these applications offer a complete IAM service for consumer (B2C) and business customers (B2B).\n\nThis is the main log in service for https://oma.posti.fi - https://shop.posti.fi - https://yhteystietoni.posti.fi - https://asiakastiedot.posti.fi - https://www.posti.fi/omatpalvelut",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "yhteystietoni.posti.fi",
+          "description": "Web-based system for address changes, mail delivery interruption and temporary mail redirection requests from consumers.",
+          "impact": "Tier 2"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "url",
+          "endpoint": "https://developer.posti.com/support-request",
+          "description": "The whole page is excluded from the scope unless you can run your tests without actually sending support requests (via the Send button or equivalent method). Such requests create unnecessary service desk tickets.",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html",
+          "description": "The following URL www.posti.fi/henkiloasiakkaat/lomakkeet/tuotantohairiot.html contains employee emails within the HTML source. For the time being this is not going to be fixed and therefore should not be reported.",
+          "impact": "Out of scope"
+        }
+      ]
     }
   },
   {
@@ -12355,73 +12771,6 @@
         }
       ],
       "out_of_scope": []
-    }
-  },
-  {
-    "id": "5ed6962a-7017-4d60-8805-e169b638528d",
-    "name": "Sqills",
-    "company_handle": "sqills",
-    "handle": "sqillscorporatewebsite",
-    "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 0,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2500,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.sqills.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.sqills.team",
-          "description": null,
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.red.sqills.team",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "booking.*.cloud.sqills.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "booking.*.sqills.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "careers.sqills.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "welcome.sqills.com",
-          "description": null,
-          "impact": "Out of scope"
-        }
-      ]
     }
   },
   {
@@ -15095,6 +15444,283 @@
     }
   },
   {
+    "id": "2cf03670-6a2d-4ac7-8b1e-2e0d84338204",
+    "name": "UZ Leuven",
+    "company_handle": "uz leuven",
+    "handle": "uzleuven",
+    "url": "https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 50,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 5000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "autodiscover.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "ecrf.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "extranet-asa.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "extranet.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "liquidfiles.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "mx1.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "mx2.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "pcrstudioruzb.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "prddsplunkhf.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "sts.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "www.uzleuven.be",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "iprange",
+          "endpoint": "193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111",
+          "description": "These are the ip's used by our reverse proxy.\nThe Host header will determine the bounty tier.\nIf a report is submitted where the Host header is not used we will default to Tier 2.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "wp5-truststroke.uzleuven.be",
+          "description": "* access to /api/ should only work from BE or NL ip's\n* access to other paths or / should not work",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "cardsonline.azdiest.be",
+          "description": "This webapp should return a http 403 error due to ip whitelisting.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "liquidfilestest.uzleuven.be",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "random.uzleuven.be/random/",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "teststs.uzleuven.be",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "w1.uzleuven.be",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "cardsonlinetst.azdiest.be",
+          "description": "This webapp should return a http 403 error due to ip whitelisting.",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.kwsdose.be",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.playuzleuven.be",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.uzleuven.*",
+          "description": "#### *.uzleuven.be (tier 3) only applies to everything that hasn't been listed in the scope.",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.contactallerg(y|ie).uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.mir.uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*dev.uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*idp*.uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*stag*.uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "url",
+          "endpoint": "files.uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "url",
+          "endpoint": "kumulus.uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "url",
+          "endpoint": "mijnacc.uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "url",
+          "endpoint": "mirc.uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "url",
+          "endpoint": "prddnighting01.uzleuven.be",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "url",
+          "endpoint": "w1.uzleuven.be/random",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "url",
+          "endpoint": "ziekenhuisschool.be",
+          "description": null,
+          "impact": "No Bounty"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "url",
+          "endpoint": "boekentoy.uzleuven.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "uz-laboboeken.web.app",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "laboboeken.uzleuven.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "boekentoy.firebaseio.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "uz-laboboeken.firebaseio.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "jobs.uzleuven.be",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "uzleuven.atlassian.net",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "vacatures.uzleuven.be",
+          "description": null,
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
     "id": "eb340a46-b5b8-4165-b8d8-bc032493e8a6",
     "name": "Ubisoft Responsible Disclosure Program",
     "company_handle": "ubisoft",
@@ -15935,6 +16561,145 @@
           "type": "other",
           "endpoint": "Third-party systems or domains referencing Voi",
           "description": "Before testing or reporting a vulnerability, confirm that the target asset is owned or managed by Voi. When in doubt, we strongly encourage you to verify the asset's ownership through the program team to avoid unintentional testing of third-party systems.",
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
+    "id": "afc4415d-c004-4cf8-9a12-e0f18cde6db5",
+    "name": "WP Engine Bug Bounty",
+    "company_handle": "wpengine",
+    "handle": "wpenginebugbounty",
+    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 0,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 2500,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "https://app.getflywheel.com",
+          "description": "This is the primary site for researchers to register and test both the Flywheel App as well as the Flywheel Platform. We will not provide credentials or bypass verification controls (i.e, a researcher will need to either provide a valid phone number or credit card to have a live site), but a researcher may register a demo site that matches the platform's functionality without verification. **Please use your Intigriti credentials to register.** Please note that any issues regarding an individual WordPress installation on the Flywheel platform, outside of plugins owned by WP Engine/Flywheel, will be considered out of scope as we do not monitor or manage customer content. We are, however, very interested in issues that may compromise customer isolation on the platform or cause data to be leaked from either a host or an unrelated customer site.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://getflywheel.com",
+          "description": "This site is the landing page for Flywheel-branded services. Most of this data is static, but there are a number of dynamic fields and functionalities that are available to be tested. Support, contact forms, and chat functionality are out-of-scope - specifically, the Sales Questions functionality or https://getflywheel.com/schedule-a-demo/. No testing should be done against these targets or any 3rd party services. Please do not contact our Support or Sales teams as part of your testing.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://my.wpengine.com",
+          "description": "The User Portal for WP Engine. Customers manage their WordPress sites, addons, and billing details through this portal. **No credentials will be provided**. Researchers are free to test functionally that requires authentication with their own accounts. Please note: no reimbursements will be made for money spent to access this part of the application.\n\nResearchers may sign up for a free trial of our Headless Platform which provides full access to the User Portal and WP Engine platform for testing.  The trial signup page can be found at https://wpengine.com/headless-wordpress/ .  Please use your Intigriti researcher email address when signing up.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://payments.wpengine.com",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://wpengine.com",
+          "description": "This the landing page for the main WP Engine website. Most of this data is static, but there are a number of dynamic fields and functionalities that are available to be tested. Support, contact forms, and Live Chat are out-of-scope - specifically, the Sales Questions functionality and https://wpengine.com/contact/. No testing should be done against these targets or any 3rd party services.\n\n**Please Note:** All customer sites on subdomains of wpengine.com, unless explicitly listed as in scope, are out of scope.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*. advancedcustomfields.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*. bettersearchreplace.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.deliciousbrains.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.localwp.com",
+          "description": "Local is the #1 local WordPress development tool.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.nitropack.io",
+          "description": "With NitroPack, you get everything you need for a fast website, in one place. Features like caching, image optimization, and a CDN are ready to go out of the box.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.studiopress.com",
+          "description": "The studiopress.com, demo.studiopress.com, and my.studiopress.com sites are public facing marketing and WordPress theme e-commerce sites. **No credentials will be provided.** Researchers are free to test functionally that requires authentication with their own accounts.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.wpengine.io",
+          "description": "This is an apex domain used for microservices hosted as subdomains and service-to-service APIs - these are intended to be \"internal\" services like APIs but have public DNS records and some may be publicly-accessible.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.wpesvc.net",
+          "description": "This is an apex domain used for microservices hosted as subdomains and service-to-service APIs - these are intended to be \"internal\" services like APIs but have public DNS records and some may be publicly-accessible.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "WP Engine-developed WordPress Plugins and Themes",
+          "description": "We accept any reports of vulnerabilities in plugins or themes managed or developed by WP Engine, with the exception of any application-level vulnerabilities in the Out of Scope section below.  These free versions closely mirror their paid counterparts, so any vulnerabilities discovered should be applicable to both the paid or free plugins.\n\nWe also accept reports for the following plugins:\nAdvanced Custom Fields\nBetter Search Replace \nWP Migrate\nWP Offload Media for Amazon S3, DigitalOcean Spaces, and Google Cloud Storage\nWP Offload SES",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://makeshift.film",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://studiopress.blog",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://torquemag.io",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://velocitize.com",
+          "description": "This domain is deprecated and bounties are no longer paid.",
+          "impact": "No Bounty"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "url",
+          "endpoint": "marketing.nitropack.io",
+          "description": "This asset is hosted at a third-party vendor and is not eligible for bounties.",
           "impact": "Out of scope"
         }
       ]
