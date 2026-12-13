@@ -107227,7 +107227,7 @@
     "name": "Yuga Labs",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 78,
+    "response_efficiency_percentage": 79,
     "submission_state": "open",
     "url": "https://hackerone.com/yuga_labs",
     "website": "http://www.yuga.com",
@@ -344283,17 +344283,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "Smokescreen Open Source Project",
-          "asset_type": "OTHER",
-          "availability_requirement": "not_defined",
-          "confidentiality_requirement": "not_defined",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "https://github.com/stripe/smokescreen\n\nStripe's Smokescreen open source project is in scope but severity is evaluated using Stripe specific threat models based on how it is used internally. Reports would have to demonstrate impact to Stripe's internal usage of Smokescreen as an egress proxy to be considered in scope. Examples would include a domain allowlist bypass and SSRF where an external attacker could impact Stripe's internal usage. DoS vulnerabilities are out of scope.",
-          "integrity_requirement": "not_defined",
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "Stripe Apps",
           "asset_type": "OTHER",
           "availability_requirement": null,
@@ -344323,17 +344312,6 @@
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
           "instruction": "Create and manage subscriptions, track usage, and issue invoices.\n\nSee Metronome for Stripe's usage-based billing solution. https://docs.stripe.com/billing/usage-based\n\nDocumentation:\n* https://stripe.com/docs/billing\n* https://docs.stripe.com/subscriptions\n* https://docs.stripe.com/invoicing\n\nSample Billing applications:\n* [stripe-samples/subscription-use-cases](https://github.com/stripe-samples/subscription-use-cases): Create subscriptions with fixed prices or usage based billing.\n* [stripe-samples/checkout-single-subscription](https://github.com/stripe-samples/checkout-single-subscription): Learn how to combine Checkout and Billing for fast subscription pages",
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "Stripe CLI",
-          "asset_type": "OTHER",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "Use the Stripe CLI to build, test, and manage your integration from the command line. Use the Stripe CLI to perform common tasks such as calling an API, testing a webhooks integration, and creating an application.\n\nDocumentation: https://docs.stripe.com/stripe-cli\n\nSee Stripe Projects for further information about a Stripe-developed CLI plugin.",
           "integrity_requirement": null,
           "max_severity": "critical"
         },
@@ -344459,17 +344437,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "Stripe Open Source",
-          "asset_type": "OTHER",
-          "availability_requirement": null,
-          "confidentiality_requirement": null,
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "Open source projects authored or maintained by Stripe. Only non-archived and non-demo/non-sample projects are in scope. In addition, if a project's README states that the project is not eligible for bug bounty rewards, reports targeting it will be categorized as Informational. Projects forked from upstream sources are not in scope unless the reported functionality is used by Stripe.\n\nBounty eligibility is restricted to supported main branches, active marketplace releases, and the latest published package releases. Missing security controls in starter code such as CSRF middleware, CSP headers, authentication, or rate limiting are out-of-scope. Reports targeting archived, unmaintained, example-only, or experimental repositories are categorized as \nInformational unless direct production impact is demonstrated.\n\nURL: https://github.com/stripe\n\n---\n\nWhen an open source project is used for Stripe internal infrastructure, the threat model and applicability of reports is assessed based on that usage. For example, smokescreen and munkisrv are deployed with assumptions or usage patterns. They are provided as a service to the community but certain compensating security controls may not be expected to be implemented by other infra within Stripe. [Example](https://github.com/stripe/munkisrv/pull/6/changes#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5R105)\n\n---\n\n**Connectors**\nPayment connectors like `stripe-commercetools-connect-app` provide support for Payment Elements and Express Checkout Elements. Order state and cart management are implemented on a per-merchant basis and are outside the scope of connectors.\n\nThe connector's security model assumes the Stripe secret key (sk_) is held server-side and not available to client-side code. Reports that require a secret key as a prerequisite to desynchronize state between a cart/payment and the connector will be closed as Informative, since the secret key grants full API access (creating payments, issuing refunds, managing customer data) and any resulting state inconsistency reflects expected key capabilities, not a connector vulnerability.",
-          "integrity_requirement": null,
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "Stripe Organizations",
           "asset_type": "OTHER",
           "availability_requirement": null,
@@ -344522,6 +344489,17 @@
           "eligible_for_submission": true,
           "instruction": "Fraud and risk management\n\nDocs: https://stripe.com/docs/radar",
           "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "Stripe Retained Developer Tools",
+          "asset_type": "OTHER",
+          "availability_requirement": "not_defined",
+          "confidentiality_requirement": "not_defined",
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "This target covers only these supported Stripe-maintained packages:\n* link-cli\n* purl\n* Supported MPP implementations, including mpp-rb, mpp-java, and mpp-rs\n* pg-schema-diff\n\nTesting must use researcher-owned accounts, repositories, credentials, databases, and data. Do not test against Stripe internal or third-party production systems.\n\nInclude the affected package and version, the supported security boundary, required configuration or prior access, exact reproduction steps, and concrete observed impact.\n\nFor pg-schema-diff, use a researcher-controlled PostgreSQL environment. Eligibility requires a demonstrated crossing between an unprivileged database role and the privileged migration operator.\n\nReports demonstrating only conditional or local impact may qualify at a lower severity. Hypothetical credential, code-execution, or financial impact without the required complete attack path does not establish that outcome.",
+          "integrity_requirement": "not_defined",
           "max_severity": "critical"
         },
         {
@@ -344610,6 +344588,17 @@
           "eligible_for_submission": true,
           "instruction": "",
           "integrity_requirement": null,
+          "max_severity": "critical"
+        },
+        {
+          "asset_identifier": "Stripe-supported Connectors",
+          "asset_type": "OTHER",
+          "availability_requirement": "not_defined",
+          "confidentiality_requirement": "not_defined",
+          "eligible_for_bounty": true,
+          "eligible_for_submission": true,
+          "instruction": "This target covers these supported Stripe-maintained Connector families:\n* Stripe Connector for Adobe Commerce / Magento\n* stripe-commercetools-connect-app\n* stripe-commercetools-checkout-app\n* stripe-commercetools-tax-app\n* stripe-sfcc-b2c-connector\n* stripe-mirakl-connector\n* Supported Stripe connectors for Oracle Opera, Oracle Simphony, Xstore, and Cegid\n\nEligibility is limited to the latest supported or active marketplace release.\n\nTesting must use researcher-owned merchant accounts, stores, credentials, orders, and test-mode payments. Do not access third-party merchant or customer data or cause unauthorized live transactions.\n\nReports must demonstrate a Connector security-boundary violation or concrete supported payment, credential, or protected-data impact. Order/cart behavior requiring prior possession of the merchant’s Stripe secret key is not independently eligible because that key already grants broader API authority. Exposure of that key to a user or process that should not possess it remains eligible.\n\nGeneric application controls, unsupported releases, third-party deployment configuration, and ordinary order/cart management defects without a demonstrated Stripe payment or security impact are not independently eligible.",
+          "integrity_requirement": "not_defined",
           "max_severity": "critical"
         },
         {
@@ -344765,6 +344754,39 @@
           "eligible_for_bounty": false,
           "eligible_for_submission": false,
           "instruction": "Stripe has a project in place to revamp its crawling infrastructure for onboard verification links. Until that work is completed reports related to this feature will be reviewed but closed as informative.",
+          "integrity_requirement": null,
+          "max_severity": "none"
+        },
+        {
+          "asset_identifier": "Smokescreen Open Source Project",
+          "asset_type": "OTHER",
+          "availability_requirement": "not_defined",
+          "confidentiality_requirement": "not_defined",
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "Smokescreen is outside the Stripe public bug bounty program. The general Stripe Open Source target does not provide alternate coverage for this repository.\n\nDo not perform additional testing against Stripe’s internal use or production deployments of Smokescreen.",
+          "integrity_requirement": "not_defined",
+          "max_severity": "none"
+        },
+        {
+          "asset_identifier": "Stripe CLI",
+          "asset_type": "OTHER",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "The general Stripe CLI is outside scope.\n\nUse the Stripe Projects target for supported Stripe Projects reports. Use Stripe Retained Developer Tools for the separately listed Link and MPP developer tools.\n\nIf Stripe CLI behavior directly compromises a separately listed Stripe-managed production boundary, submit against that specific production target.",
+          "integrity_requirement": null,
+          "max_severity": "none"
+        },
+        {
+          "asset_identifier": "Stripe Open Source",
+          "asset_type": "OTHER",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "Stripe’s GitHub organization is not generally included in this program.\n\nOnly code targets separately listed on the current Scope page are eligible, including supported Stripe SDKs, Stripe Projects, Stripe Retained Developer Tools, Stripe-supported Connectors, and Munkisrv under its Stripe-specific instructions.\n\nSmokescreen, unlisted repositories, samples, demos, starter applications, documentation-only tools, and experimental or unmaintained repositories are outside scope unless the report  demonstrates direct impact to a separately listed Stripe-managed production boundary.",
           "integrity_requirement": null,
           "max_severity": "none"
         },
