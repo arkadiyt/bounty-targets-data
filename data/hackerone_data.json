@@ -106797,7 +106797,7 @@
     "name": "Daimler Truck",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 84,
+    "response_efficiency_percentage": 70,
     "submission_state": "open",
     "url": "https://hackerone.com/daimler_truck",
     "website": "https://www.daimlertruck.com/",
@@ -495913,6 +495913,17 @@
           "eligible_for_bounty": false,
           "eligible_for_submission": false,
           "instruction": "including local versions",
+          "integrity_requirement": null,
+          "max_severity": "none"
+        },
+        {
+          "asset_identifier": "kayak.com/trips/ical/*",
+          "asset_type": "WILDCARD",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "We know about the following behaviour of Trips calendar feed URLs (`/trips/ical/*`) on all KAYAK brands and are working on a fix. Until we remove this notice, **reports that only show these behaviours will be closed as Invalid (Not Applicable)**. They are not eligible for a bounty and will not be counted as duplicates:\n\n- A calendar feed URL or token you got legitimately can read the same owner's other trips, or their account-wide feed. Legitimate ways to get one include: being, or having been, a collaborator; viewing a trip shared by link; or receiving a calendar link from the owner.\n- A calendar feed URL keeps working after the owner unshares the trip, removes or downgrades a collaborator, or turns off link sharing.\n- Calendar feed tokens are tied to the account rather than to one trip or one person, or are shared between the per-trip and account-wide feeds.\n- Information that is only useful for these behaviours, such as an owner ID or trip ID prefix seen on a trip page or in an API response you have access to, or the content of the calendar feed.\n\nPlease read this section before submitting a Trips calendar finding. Reports that describe the behaviours above under a different name, on a different brand or domain, or with a different setup, will also be closed as Invalid.\n\n### Still in scope and eligible for a bounty\n\n- Getting a calendar feed URL or token for a trip or account you have **never** had any access to (no share, no public link, no calendar link from the owner), for example by predicting or deriving tokens, or by getting another user's token through some other bug.\n- Any way to **change** trip data, gain editor or owner rights, take over a trip's ownership, or take over an account, whether or not it involves calendar feeds.\n- Access to trips or bookings outside the Trips calendar feeds, such as Trips APIs, share links, ownership transfer, or booking data.\n- Any of the excluded behaviours combined with a separate new bug that gives significantly more impact. Please explain clearly what is new.\n\nIf you think your finding is a new attack and not covered by this exclusion, explain why in the first paragraph of your report. We review every report, and will reward reports that show a new attack.\n\nWe will remove this notice when the fix is released, and we welcome retests after that.\n",
           "integrity_requirement": null,
           "max_severity": "none"
         },
