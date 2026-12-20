@@ -27522,7 +27522,7 @@
     "name": "Hertz VDP",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 61,
+    "response_efficiency_percentage": 62,
     "submission_state": "open",
     "url": "https://hackerone.com/hertz",
     "website": "http://hertz.com",
@@ -499289,6 +499289,50 @@
           "eligible_for_bounty": false,
           "eligible_for_submission": false,
           "instruction": "These are hosted on WordPress.com and we don't have access to modify the code, servers, etc. Check [Automattic's HackerOne program](https://hackerone.com/automattic) for details on reporting vulnerabilities with WordPress.com sites.",
+          "integrity_requirement": null,
+          "max_severity": "none"
+        }
+      ]
+    }
+  },
+  {
+    "allows_bounty_splitting": false,
+    "average_time_to_bounty_awarded": null,
+    "average_time_to_first_program_response": null,
+    "average_time_to_report_resolved": null,
+    "handle": "gocd",
+    "id": 0,
+    "managed_program": false,
+    "name": "GoCD",
+    "offers_bounties": false,
+    "offers_swag": false,
+    "response_efficiency_percentage": null,
+    "submission_state": "open",
+    "url": "https://hackerone.com/gocd",
+    "website": "https://github.com/gocd/gocd",
+    "targets": {
+      "in_scope": [
+        {
+          "asset_identifier": "GoCD (https://www.gocd.org/download)",
+          "asset_type": "DOWNLOADABLE_EXECUTABLES",
+          "availability_requirement": "medium",
+          "confidentiality_requirement": "medium",
+          "eligible_for_bounty": false,
+          "eligible_for_submission": true,
+          "instruction": "Test on your own local GoCD installation.",
+          "integrity_requirement": "medium",
+          "max_severity": "critical"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "asset_identifier": "*.gocd.org",
+          "asset_type": "WILDCARD",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "Please do not raise issues regarding docs.gocd.org, www.gocd.org etc.",
           "integrity_requirement": null,
           "max_severity": "none"
         }
