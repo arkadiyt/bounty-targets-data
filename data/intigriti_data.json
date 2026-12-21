@@ -219,6 +219,79 @@
     }
   },
   {
+    "id": "badcb3b0-34be-4bd1-9186-7678aa5b5d17",
+    "name": "Allegro",
+    "company_handle": "allegro",
+    "handle": "allegrobugbounty",
+    "url": "https://www.intigriti.com/programs/allegro/allegrobugbounty/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 100,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 4000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*.allegro.cz.allegrosandbox.pl",
+          "description": "Allegro sandbox environment for the Czech Republic.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.allegro.pl.allegrosandbox.pl",
+          "description": "The main sandbox environment that replicates Allegro production. For more information please visit [developer website](https://developer.allegro.pl/tutorials/basic-information-VL6YelvVKTn#test-environment).",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.allegro.sk.allegrosandbox.pl",
+          "description": "Allegro sandbox environment for Slovakia.",
+          "impact": "Tier 2"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "wildcard",
+          "endpoint": "*.allegro.cz",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.allegro.pl",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.allegro.sk",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.allegrogroup.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "other",
+          "endpoint": "Any production website owned by Allegro not listed in Domains",
+          "description": null,
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
     "id": "f2a437ca-68cb-455c-81ba-3b8cd1b21cb2",
     "name": "Arbonia VDP program",
     "company_handle": "arbonia",
@@ -5144,6 +5217,180 @@
     }
   },
   {
+    "id": "e85b4b33-7785-43b5-a5aa-5bcd226688b4",
+    "name": "Here Technologies",
+    "company_handle": "heretechnologies",
+    "handle": "heretechnologies",
+    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 0,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 2000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "ios",
+          "endpoint": "HERE WeGo iOS",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "android",
+          "endpoint": "HERE WeGo Android",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "registry.service.api.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.data.api.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.metrics.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "search.hereapi.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "transit.hereapi.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "vector.hereapi.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "mobilitygraph.hereapi.com",
+          "description": "Including, but not limited to, following applications:\nhttps://predictor.mobilitygraph.hereapi.com/\nhttps://profile.mobilitygraph.hereapi.com/\nhttps://subscription.mobilitygraph.hereapi.com/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.router.hereapi.com",
+          "description": "Including, but not limited to, following applications:\nhttps://matrix.router.hereapi.com/\nhttps://subp-als.matrix.router.hereapi.com/v8/matrix\nhttps://transit.router.hereapi.com/\nhttps://intermodal.router.hereapi.com/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.subp-router.hereapi.com",
+          "description": "Including, but not limited to, following application:\nhttps://vip-als.subp-router.hereapi.com/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.hereapi.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "account.api.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "account.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "listing.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "mapcreator.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.scbe.api.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.here.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "xyz.api.here.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.naksha.here.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "interactive.data.api.platform.here.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "other",
+          "endpoint": "Leaked/Compromised Employee Credentials",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "Leaked Service Credentials",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "All other related services owned by HERE",
+          "description": null,
+          "impact": "Tier 3"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
     "id": "5c7a8f79-a23b-4367-a2c6-63a2d48586ee",
     "name": "Het Laatste Nieuws",
     "company_handle": "dpgm",
@@ -5362,72 +5609,6 @@
           "endpoint": "https://bugbounty.hex.tech",
           "description": null,
           "impact": "Tier 1"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
-    "id": "d322e3cf-1325-48cf-8aaf-c1d8d945494d",
-    "name": "Hostinger Sprint Program (POV)",
-    "company_handle": "hostinger",
-    "handle": "hostingersprintprogrampov",
-    "url": "https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 100,
-      "currency": "USD"
-    },
-    "max_bounty": {
-      "value": 25000,
-      "currency": "USD"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "hpanel.hostinger.com",
-          "description": null,
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "builder.hostinger.com",
-          "description": null,
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "ecommerce.hostinger.com",
-          "description": null,
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "payments.hostinger.com",
-          "description": null,
-          "impact": "Tier 1"
-        },
-        {
-          "type": "url",
-          "endpoint": "reach.hostinger.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "ai-builder.hostinger.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "mail.hostinger.com",
-          "description": null,
-          "impact": "Tier 2"
         }
       ],
       "out_of_scope": []
@@ -8437,6 +8618,102 @@
     }
   },
   {
+    "id": "13e4f5c9-5d05-4b55-b957-b036854c6ec6",
+    "name": "NVIDIA Public Bug Bounty",
+    "company_handle": "nvidia",
+    "handle": "nvidiapublicbugbounty",
+    "url": "https://www.intigriti.com/programs/nvidia/nvidiapublicbugbounty/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 150,
+      "currency": "USD"
+    },
+    "max_bounty": {
+      "value": 15000,
+      "currency": "USD"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "other",
+          "endpoint": "Host GPU visibility or state from containers granted GPU access",
+          "description": null,
+          "impact": "No Bounty"
+        },
+        {
+          "type": "other",
+          "endpoint": " new CDI-based architecture",
+          "description": "Refer to github documentation: https://github.com/cncf-tags/container-device-interface",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "other",
+          "endpoint": "All Other NVIDIA Container Toolkit Assets",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "libNVVM API",
+          "description": "**libNVVM API** provides an interface for generating PTX code from both binary and text NVVM IR inputs. Compatible input can be generated by tools and libraries that produce LLVM 7.0 IR and bitcode.\n\nMore information: https://docs.nvidia.com/cuda/libnvvm-api/index.html",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "other",
+          "endpoint": "Nsight Systems",
+          "description": "**NSIGHT Systems CLI** provides a simple interface to collect on a target without using the GUI. The collected data can then be copied to any system and analyzed later.\n\nThe CLI is distributed in the Target directory of the standard Nsight Systems download package.\n\nIf you wish to run the CLI without root (recommended mode), you will want to install in a directory where you have full access.\n\nMore information: https://docs.nvidia.com/nsight-systems/UserGuide/index.html\n\n**In Scope:**\n* Security testing for Nsight Systems should be limited to the CUDA Toolkit on x86 desktop platforms.\n\n* Ensure that many Nsight Systems commands, which require super-user privileges, cannot be overridden through privilege escalation during security testing.",
+          "impact": "No Bounty"
+        },
+        {
+          "type": "other",
+          "endpoint": "NVIDIA Nsight Developer Tools",
+          "description": "**NVIDIA Nsight Developer Tools** are a powerful set of libraries, SDKs, and developer tools spanning across desktop and mobile targets that enable developers to build, debug, profile, and develop software that utilizes the latest accelerated computing hardware.\n\nMore information about all dev tools: https://developer.nvidia.com/tools-overview\n\n---\n\n**Scoping focus:**\n\n*Debugger Security:*\nLook for Hardware Misconfiguration:\nEnsure debuggers do not allow hardware to be put in a bad state.\nThis is critical in cloud environments to prevent one container from affecting other users or the entire machine.\n\n*Virtualization Security:*\nInvestigate any actions that could lead to escaping virtualization.\nEscaping virtualization can compromise the security of the entire system.\n\n*User Permissions:*\nCheck that only super users have the rights to control or affect processes belonging to other users.\nRelated article, see overview point 2: https://developer.nvidia.com/nvidia-development-tools-solutions-err_nvgpuctrperm-permission-issue-performance-counters\n\n*Context Isolation:*\nFocus on ensuring that profilers maintain strict context isolation.\nVerify that profilers do not interfere with or access other applications during context switches.\n\nTest for vulnerabilities that could allow a profiler to escape its designated context and affect other processes.\n\nBy concentrating on these areas, security researchers can help identify and mitigate potential security risks associated with profilers.\n\n**Further resources about specific dev tools**\n\n**CUDA-GDB** is the NVIDIA tool for debugging CUDA applications on Linux and QNX systems.: https://docs.nvidia.com/cuda/cuda-gdb/index.html\n\n**Nsight Compute** is an interactive kernel profiler for CUDA applications. It provides detailed performance metrics and API debugging via a user interface and command line tool.: https://docs.nvidia.com/nsight-compute/index.html\n\n**Nsight Eclipse Plugins** offers full-featured IDE that provides an all-in-one integrated environment to edit, build, debug and profile CUDA-C applications.: https://docs.nvidia.com/cuda/nsightee-plugins-install-guide/index.html\n\n**NVIDIA® Nsight™ Eclipse Edition** is a unified CPU plus GPU integrated development environment (IDE) for developing CUDA® applications on Linux and Mac OS X for the x86, and ARM platforms. It is designed to help developers on all stages of the software development process.: https://docs.nvidia.com/cuda/nsight-eclipse-plugins-guide/index.html\n\n**Compute Sanitizer** is a functional correctness checking suite included in the CUDA toolkit: https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/index.html\n\n**The Nsight Systems CLI** provides a simple interface to collect on a target without using the GUI. The collected data can then be copied to any system and analyzed later.: https://docs.nvidia.com/nsight-systems/UserGuide/index.html",
+          "impact": "No Bounty"
+        },
+        {
+          "type": "other",
+          "endpoint": "NVRTC library",
+          "description": "**NVRTC** is a runtime compilation library for CUDA C++. It accepts CUDA C++ source code in character string form and creates handles that can be used to obtain the PTX. The PTX string generated by NVRTC can be loaded by cuModuleLoadData and cuModuleLoadDataEx, and linked with other modules by using the nvJitLink library or using cuLinkAddData of the CUDA Driver API. This facility can often provide optimizations and performance not possible in a purely offline static compilation.\n\nMore information: https://docs.nvidia.com/cuda/nvrtc/",
+          "impact": "No Bounty"
+        },
+        {
+          "type": "other",
+          "endpoint": "CUDA Libraries",
+          "description": "**Scoping guidance:**\n* Only test most CUDA toolkit major/minor release, example: version 13.1. Download link: https://developer.nvidia.com/cuda-downloads\n* Test nvJPEG most recent version included in CUDA toolkit\n* Test nvCOMP most recent version, download link: https://developer.nvidia.com/nvcomp-downloads\n\n**Out of scope:**\nAll libraries and versions not explicitly mentioned above\n\nDeprecated platforms: maxwell, pascal and volta",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "NVCC",
+          "description": "**NVCC is the CUDA Compiler Driver**\n\nMore information: https://docs.nvidia.com/cuda/cuda-compiler-driver-nvcc/index.html",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "nvJitLink APIs",
+          "description": "**nvJitLink** The JIT Link APIs are a set of APIs which can be used at runtime to link together GPU devide code.\n\nMore information:  https://docs.nvidia.com/cuda/nvjitlink/index.html",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "CUDA Runtime APIs",
+          "description": "Documentation: https://docs.nvidia.com/cuda/cuda-driver-api/index.html",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "other",
+          "endpoint": "CUDA Driver APIs",
+          "description": "Documentation: https://docs.nvidia.com/cuda/cuda-runtime-api/index.html",
+          "impact": "Tier 3"
+        }
+      ],
+      "out_of_scope": []
+    }
+  },
+  {
     "id": "c45fe6df-1e31-4701-8e75-e9f01919ea20",
     "name": "NVIDIA Vulnerability Disclosure Program",
     "company_handle": "nvidia",
@@ -8827,6 +9104,151 @@
         }
       ],
       "out_of_scope": []
+    }
+  },
+  {
+    "id": "0fd1d85b-2d33-4966-b5a0-caabfda5108e",
+    "name": "Ninja Kiwi Games Bug Bounty program",
+    "company_handle": "ninjakiwigames",
+    "handle": "ninjakiwigames",
+    "url": "https://www.intigriti.com/programs/ninjakiwigames/ninjakiwigames/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 75,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 4125,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "analytics.ninjakiwi.com",
+          "description": "This domain hosts the API that consumed analytics events from our game clients",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.ninjakiwi.com",
+          "description": "This domain hosts the API for our mobile and PC games. Monitoring traffic through one of our game clients is the easiest method to investigate our main API. Most of our applications are available for free on [Steam](https://store.steampowered.com/developer/ninjakiwigames/#browse). Please carefully read the in-scope section regarding what sorts of exploits will be considering in-scope for this domain.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "guts.ninjakiwi.com",
+          "description": "This is the backend services for certain BTD6 in-game features such as Contested Territories and the Map Creator.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.ninjakiwi.me",
+          "description": "ninjakiwi.me is a domain which hosts many of Ninja Kiwi's employtee only services. Any subdomain is eligible for the program.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.nkstatic.com",
+          "description": "This domain hosts static content for Ninja Kiwi games and website.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "battles.tv",
+          "description": "Battles.tv is used to share replays from our Bloons TD Battles game.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "data.ninjakiwi.com",
+          "description": "This domain hosts our **public** data API which grants open access to in-game data from our biggest games. For example player profiles, leaderboards and event information is available through this domain.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "ninja.kiwi",
+          "description": "This domain is used by Ninja Kiwi for our URL shortener service, ie https://ninja.kiwi/intigriti.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "ninjakiwi.com",
+          "description": "Please note that the ninjakiwi.com domain has a number of subdomains which are not in-scope. These are domains which are managed by third party providers. This includes (but it not limited to):\n- support.ninjakiwi.com\n- store.ninjakiwi.com\n- btd6store.ninjakiwi.com\n- battles2store.ninjakiwi.com\n\nIf you are unsure please feel free to reach out to us at security@ninjakiwi.com.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "alerts.ninjakiwi.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "boomer2.ninjakiwi.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "ct.ninjakiwi.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "mynk-dash.ninjakiwi.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "mynk.ninjakiwi.com",
+          "description": "This is a legacy domain which powers our Flash games. Uses Flash AMF. This service will be shut down in early December 2026 and is no longer eligible for bounty payments.",
+          "impact": "No Bounty"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.souparea.com",
+          "description": "This domain will be considered out of scope unless it can be shown to allow an exploit on one of our Tier 1-3 domains.",
+          "impact": "No Bounty"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "url",
+          "endpoint": "rancher.ninjakiwi.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "rancher.ninjakiwi.me",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "store.ninjakiwi.com",
+          "description": "If you've found an issue with this domain you can contact Shopify here - https://www.shopify.com/bugbounty",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "support.ninjakiwi.com",
+          "description": "If you've found an issue with this domain you can contact Zendesk here - https://support.zendesk.com/hc/en-us/articles/4409154830874-Zendesk-Bug-Bounty-Program",
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "icarusadmin.ninjakiwi.com",
+          "description": null,
+          "impact": "Out of scope"
+        }
+      ]
     }
   },
   {
@@ -11164,6 +11586,79 @@
     }
   },
   {
+    "id": "a5bd8905-a802-41c7-b31d-03d5f521f876",
+    "name": "Salto Home Solutions",
+    "company_handle": "saltosystems",
+    "handle": "saltohomesolutions",
+    "url": "https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 5,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 2000,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "staging.api.danalock.com",
+          "description": "# Environment Prefixing Policy\nOur API endpoints are identified by a specific prefix in the URL to distinguish between development tiers:\n\n* Production: api.domain.com (Base URL)\n* Staging: staging.api.domain.com (Prefix: staging.)\n* Development: dev.api.domain.com (Prefix: dev.)\n\nProduction Environment: https://api.danalock.com\nStaging Environment: https://staging.api.danalock.com\nDevelopment Environment: https://dev.api.danalock.com\n\n**Please use the staging environment! We have provided user and lock for only the staging part, and we would very much like to avoid any and all disruption to the live enviorment!**\n\n# Here is how you can get access to staging api\n\n```\ncurl --request POST \\\n  --url https://staging.api.danalock.com/oauth2/token \\\n  --header 'Content-Type: application/x-www-form-urlencoded' \\\n  --data client_id=danalock-web \\\n  --data grant_type=password \\\n  --data username=shs-intigriti@saltosystems.com \\\n  --data password=FxaK7Q27E3airx1\n```\n\nLogin: shs-intigriti@saltosystems.com / FxaK7Q27E3airx1\nhttps://staging.my.danalock.com/\n\nDanapad: E0:CB:05:75:8A:21\nDanabridge: 5C:E4:B4:1B:54:0C\nDanalock: B9:22:D8:5C:8E:0B\n\nYou could also create your own staging account and insert username + password into the CURL command instead of the designated user, but only the one we provide will have a lock, pad & brigde connected to the user. A Danalock V3 has been made available for testing. It has the Danabridge accessory added as well. The placement is our office and connection is our guest WiFi.\n\n*We have experienced that the test equipment and accounts we provide have had lock and accessories removed, and passwords changed and so on. This is likely not malicious, but if it happens or if you notice it, please inform us, and we will reset them to match the description.*\n\n# Create a staging account\nIf you want to you can create your own account of course:\n\nGo to https://staging.my.danalock.com/\nClick Sign-in\nClick “Create Account”\nEnter email and password.\n\nFurther information regarding api operations for danaserver & brigde has been attached as .md files in the \"In scope\" section.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "android",
+          "endpoint": "Danalock Android",
+          "description": "Danalock main app for Android costumers.\n\nhttps://play.google.com/store/apps/details?id=com.danalock.wormhole&hl=da\n\nFrom version 3.0 of both Android and iOS Wormhole, it’s possible to change Danaserver environment in the app. From the login screen: Toggle the custom backend option by tapping the corners of the screen like this:\n\nUR UR DL DR UL UL DL DR",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "ios",
+          "endpoint": "Danalock IOS",
+          "description": "Danalock main app for IOS costumers.\n\nhttps://apps.apple.com/dk/app/danalock/id1606883818?l=da\n\nFrom version 3.0 of both Android and iOS Wormhole, it’s possible to change Danaserver environment in the app. From the login screen: Toggle the custom backend option by tapping the corners of the screen like this:\n\nUR UR DL DR UL UL DL DR",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://danalock.com/",
+          "description": "Danalock main webiste for costumers.",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://staging.airbnb.danalock.com/login",
+          "description": "The Danalock-Airbnb partnership enables automated, keyless entry for guests by automatically generating, updating, and deleting unique PIN codes for the Danapad V3 based on Airbnb booking dates.\n\nYou can find this in https://staging.danalock.com/login in the top right corner.\n\nA Danalock V3 has been made avalible for testing. It has the Danabridge accessory added as well. The placement is our office and connection is our guest WiFi.\n\nLogin: shs-intigriti@saltosystems.com / FxaK7Q27E3airx1\nhttps://staging.danalock.com/login\nhttps://staging.airbnb.danalock.com/login",
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://api.danalock.com/swagger/index.html",
+          "description": "DanaServer API is documented using Swagger tool.\nThe URL shows the current production API documentation.\nWe may award a bonus for Swagger related findings depending on the business impact.",
+          "impact": "Tier 3"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "url",
+          "endpoint": "https://api.danalock.com",
+          "description": null,
+          "impact": "Out of scope"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://dev.api.danalock.com",
+          "description": null,
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
     "id": "8ae2027e-eba1-4b17-a7f6-9da683b2f6c7",
     "name": "Salto Vulnerability Disclosure ",
     "company_handle": "saltosystems",
@@ -11702,73 +12197,6 @@
         }
       ],
       "out_of_scope": []
-    }
-  },
-  {
-    "id": "5ed6962a-7017-4d60-8805-e169b638528d",
-    "name": "Sqills",
-    "company_handle": "sqills",
-    "handle": "sqillscorporatewebsite",
-    "url": "https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 0,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2500,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.sqills.com",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.sqills.team",
-          "description": null,
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "wildcard",
-          "endpoint": "*.red.sqills.team",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "booking.*.cloud.sqills.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "booking.*.sqills.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "careers.sqills.com",
-          "description": null,
-          "impact": "Out of scope"
-        },
-        {
-          "type": "url",
-          "endpoint": "welcome.sqills.com",
-          "description": null,
-          "impact": "Out of scope"
-        }
-      ]
     }
   },
   {
@@ -14590,6 +15018,145 @@
           "type": "other",
           "endpoint": "Third-party systems or domains referencing Voi",
           "description": "Before testing or reporting a vulnerability, confirm that the target asset is owned or managed by Voi. When in doubt, we strongly encourage you to verify the asset's ownership through the program team to avoid unintentional testing of third-party systems.",
+          "impact": "Out of scope"
+        }
+      ]
+    }
+  },
+  {
+    "id": "afc4415d-c004-4cf8-9a12-e0f18cde6db5",
+    "name": "WP Engine Bug Bounty",
+    "company_handle": "wpengine",
+    "handle": "wpenginebugbounty",
+    "url": "https://www.intigriti.com/programs/wpengine/wpenginebugbounty/detail",
+    "status": "open",
+    "confidentiality_level": "public",
+    "tacRequired": false,
+    "twoFactorRequired": false,
+    "min_bounty": {
+      "value": 0,
+      "currency": "EUR"
+    },
+    "max_bounty": {
+      "value": 2500,
+      "currency": "EUR"
+    },
+    "targets": {
+      "in_scope": [
+        {
+          "type": "url",
+          "endpoint": "https://app.getflywheel.com",
+          "description": "This is the primary site for researchers to register and test both the Flywheel App as well as the Flywheel Platform. We will not provide credentials or bypass verification controls (i.e, a researcher will need to either provide a valid phone number or credit card to have a live site), but a researcher may register a demo site that matches the platform's functionality without verification. **Please use your Intigriti credentials to register.** Please note that any issues regarding an individual WordPress installation on the Flywheel platform, outside of plugins owned by WP Engine/Flywheel, will be considered out of scope as we do not monitor or manage customer content. We are, however, very interested in issues that may compromise customer isolation on the platform or cause data to be leaked from either a host or an unrelated customer site.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://getflywheel.com",
+          "description": "This site is the landing page for Flywheel-branded services. Most of this data is static, but there are a number of dynamic fields and functionalities that are available to be tested. Support, contact forms, and chat functionality are out-of-scope - specifically, the Sales Questions functionality or https://getflywheel.com/schedule-a-demo/. No testing should be done against these targets or any 3rd party services. Please do not contact our Support or Sales teams as part of your testing.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://my.wpengine.com",
+          "description": "The User Portal for WP Engine. Customers manage their WordPress sites, addons, and billing details through this portal. **No credentials will be provided**. Researchers are free to test functionally that requires authentication with their own accounts. Please note: no reimbursements will be made for money spent to access this part of the application.\n\nResearchers may sign up for a free trial of our Headless Platform which provides full access to the User Portal and WP Engine platform for testing.  The trial signup page can be found at https://wpengine.com/headless-wordpress/ .  Please use your Intigriti researcher email address when signing up.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://payments.wpengine.com",
+          "description": null,
+          "impact": "Tier 1"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://wpengine.com",
+          "description": "This the landing page for the main WP Engine website. Most of this data is static, but there are a number of dynamic fields and functionalities that are available to be tested. Support, contact forms, and Live Chat are out-of-scope - specifically, the Sales Questions functionality and https://wpengine.com/contact/. No testing should be done against these targets or any 3rd party services.\n\n**Please Note:** All customer sites on subdomains of wpengine.com, unless explicitly listed as in scope, are out of scope.",
+          "impact": "Tier 1"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*. advancedcustomfields.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*. bettersearchreplace.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.deliciousbrains.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.localwp.com",
+          "description": "Local is the #1 local WordPress development tool.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.nitropack.io",
+          "description": "With NitroPack, you get everything you need for a fast website, in one place. Features like caching, image optimization, and a CDN are ready to go out of the box.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.studiopress.com",
+          "description": "The studiopress.com, demo.studiopress.com, and my.studiopress.com sites are public facing marketing and WordPress theme e-commerce sites. **No credentials will be provided.** Researchers are free to test functionally that requires authentication with their own accounts.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.wpengine.io",
+          "description": "This is an apex domain used for microservices hosted as subdomains and service-to-service APIs - these are intended to be \"internal\" services like APIs but have public DNS records and some may be publicly-accessible.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.wpesvc.net",
+          "description": "This is an apex domain used for microservices hosted as subdomains and service-to-service APIs - these are intended to be \"internal\" services like APIs but have public DNS records and some may be publicly-accessible.",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "WP Engine-developed WordPress Plugins and Themes",
+          "description": "We accept any reports of vulnerabilities in plugins or themes managed or developed by WP Engine, with the exception of any application-level vulnerabilities in the Out of Scope section below.  These free versions closely mirror their paid counterparts, so any vulnerabilities discovered should be applicable to both the paid or free plugins.\n\nWe also accept reports for the following plugins:\nAdvanced Custom Fields\nBetter Search Replace \nWP Migrate\nWP Offload Media for Amazon S3, DigitalOcean Spaces, and Google Cloud Storage\nWP Offload SES",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://makeshift.film",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://studiopress.blog",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://torquemag.io",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "https://velocitize.com",
+          "description": "This domain is deprecated and bounties are no longer paid.",
+          "impact": "No Bounty"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "type": "url",
+          "endpoint": "marketing.nitropack.io",
+          "description": "This asset is hosted at a third-party vendor and is not eligible for bounties.",
           "impact": "Out of scope"
         }
       ]
