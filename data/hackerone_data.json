@@ -67807,7 +67807,7 @@
     "name": "Alshaya",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 81,
+    "response_efficiency_percentage": 77,
     "submission_state": "open",
     "url": "https://hackerone.com/alshaya",
     "website": "https://alshaya.com",
@@ -155674,7 +155674,7 @@
           "confidentiality_requirement": "high",
           "eligible_for_bounty": true,
           "eligible_for_submission": true,
-          "instruction": null,
+          "instruction": "This entry covers the Corporate Tools container-based Website Hosting product only: the customer containers, the shared database cluster and the servers they run on. It does not cover the Epik cPanel shared hosting servers, which are listed separately by host name.",
           "integrity_requirement": "high",
           "max_severity": "critical"
         },
@@ -156723,6 +156723,17 @@
           "eligible_for_submission": false,
           "instruction": "Impersonation/preview hosts; report findings against the primary host instead.",
           "integrity_requirement": "none",
+          "max_severity": "none"
+        },
+        {
+          "asset_identifier": "*.at.two.corporatetools.com",
+          "asset_type": "WILDCARD",
+          "availability_requirement": null,
+          "confidentiality_requirement": null,
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "Impersonation/preview hosts; report findings against the primary host instead.",
+          "integrity_requirement": null,
           "max_severity": "none"
         },
         {
@@ -471874,7 +471885,7 @@
     "name": "Logitech",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 79,
+    "response_efficiency_percentage": 80,
     "submission_state": "open",
     "url": "https://hackerone.com/logitech",
     "website": "https://www.logitech.com",
@@ -483582,7 +483593,7 @@
     "name": "Superhuman (formerly Grammarly)",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 91,
+    "response_efficiency_percentage": 92,
     "submission_state": "open",
     "url": "https://hackerone.com/superhuman",
     "website": "https://superhuman.com/",
@@ -486550,104 +486561,6 @@
   },
   {
     "allows_bounty_splitting": true,
-    "average_time_to_bounty_awarded": 6244.0,
-    "average_time_to_first_program_response": 501.0,
-    "average_time_to_report_resolved": 8256.0,
-    "handle": "omise",
-    "id": 0,
-    "managed_program": false,
-    "name": "Omise",
-    "offers_bounties": true,
-    "offers_swag": false,
-    "response_efficiency_percentage": 45,
-    "submission_state": "open",
-    "url": "https://hackerone.com/omise",
-    "website": "https://www.omise.co",
-    "targets": {
-      "in_scope": [
-        {
-          "asset_identifier": "api.omise.co",
-          "asset_type": "URL",
-          "availability_requirement": "high",
-          "confidentiality_requirement": "high",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "https://api.omise.co \n\nOmise API handles all operations except token creation. No credit card is ever transmitted to the API. The API can charge cards, capture charges, perform refunds, create transfers, among many others. All API endpoints can be found in our Documentation at https://www.omise.co/api-reference",
-          "integrity_requirement": "high",
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "dashboard.omise.co",
-          "asset_type": "URL",
-          "availability_requirement": "medium",
-          "confidentiality_requirement": "high",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "https://dashboard.omise.co \nWeb Dashboard where merchants signin, signup and view all information for their accounts. Some actions are also possible to be run from the dashboard, such as refunding a charge or creating a transfer withdraw.",
-          "integrity_requirement": "high",
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "github.com",
-          "asset_type": "SOURCE_CODE",
-          "availability_requirement": "low",
-          "confidentiality_requirement": "low",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "https://github.com/omise",
-          "integrity_requirement": "medium",
-          "max_severity": "high"
-        },
-        {
-          "asset_identifier": "offsite.omise.co",
-          "asset_type": "URL",
-          "availability_requirement": "low",
-          "confidentiality_requirement": "high",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "https://offsite.omise.co \nInternet Banking redirect application.",
-          "integrity_requirement": "high",
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "vault.omise.co",
-          "asset_type": "URL",
-          "availability_requirement": "high",
-          "confidentiality_requirement": "high",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "https://vault.omise.co\n\nOmise vault is used only for receiving credit cards data and exchanging it for a token which can be used to charge a card or create a permanent card on file (customer) for recurring charges. https://www.omise.co/tokens-api \n",
-          "integrity_requirement": "high",
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "www.omise.co",
-          "asset_type": "URL",
-          "availability_requirement": "medium",
-          "confidentiality_requirement": "low",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "https://www.omise.co \nOmise Informational and Documentation main website.",
-          "integrity_requirement": "low",
-          "max_severity": "high"
-        },
-        {
-          "asset_identifier": "www.opn.ooo",
-          "asset_type": "URL",
-          "availability_requirement": "medium",
-          "confidentiality_requirement": "low",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "",
-          "integrity_requirement": "low",
-          "max_severity": "high"
-        }
-      ],
-      "out_of_scope": []
-    }
-  },
-  {
-    "allows_bounty_splitting": true,
     "average_time_to_bounty_awarded": 1305.0,
     "average_time_to_first_program_response": 11.0,
     "average_time_to_report_resolved": 2373.0,
@@ -488633,7 +488546,7 @@
     "name": "Kiwi.com",
     "offers_bounties": true,
     "offers_swag": true,
-    "response_efficiency_percentage": 87,
+    "response_efficiency_percentage": 88,
     "submission_state": "open",
     "url": "https://hackerone.com/kiwicom",
     "website": "https://www.kiwi.com",
