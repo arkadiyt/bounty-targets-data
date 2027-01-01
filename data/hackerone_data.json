@@ -40345,7 +40345,7 @@
     "name": "AWS VDP",
     "offers_bounties": false,
     "offers_swag": false,
-    "response_efficiency_percentage": 67,
+    "response_efficiency_percentage": 66,
     "submission_state": "open",
     "url": "https://hackerone.com/aws_vdp",
     "website": "https://aws.amazon.com/",
@@ -442213,17 +442213,6 @@
           "max_severity": "critical"
         },
         {
-          "asset_identifier": "sso.8x8.com",
-          "asset_type": "URL",
-          "availability_requirement": "high",
-          "confidentiality_requirement": "high",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "8x8 Single Sign-On (SSO) is a session and user authentication service that permits a user to use one set of login credentials, such as name and password, to access multiple 8x8 applications.\n⚠️ MFA-bypasses requiring prior knowledge of credentials will be treated with `MEDIUM` severity.",
-          "integrity_requirement": "high",
-          "max_severity": "critical"
-        },
-        {
           "asset_identifier": "sso.8x8pilot.com",
           "asset_type": "URL",
           "availability_requirement": "medium",
@@ -442297,17 +442286,6 @@
           "eligible_for_bounty": false,
           "eligible_for_submission": true,
           "instruction": "(CPaaS) Admin Back Office Application for managing voice services.\n▶︎ RDP: If You See Something, Say Something",
-          "integrity_requirement": "high",
-          "max_severity": "critical"
-        },
-        {
-          "asset_identifier": "vcc-*.8x8.com",
-          "asset_type": "WILDCARD",
-          "availability_requirement": "high",
-          "confidentiality_requirement": "high",
-          "eligible_for_bounty": true,
-          "eligible_for_submission": true,
-          "instruction": "► Contact Center Agent Workspace:\n`./AGUI/login.php`\n► Configuration Manager:\n`./CM/login.php`\n\n⚠️ Latest version of software usually available on https://vcc-na30.8x8.com/\n⚠️ shareable Wallboard links are out of scope\n⚠️ Third-party websites implementing 8x8 chat solutions (outside of `*.8x8.com` domains) are out of scope",
           "integrity_requirement": "high",
           "max_severity": "critical"
         },
@@ -442578,6 +442556,17 @@
           "max_severity": "none"
         },
         {
+          "asset_identifier": "sso.8x8.com",
+          "asset_type": "URL",
+          "availability_requirement": "high",
+          "confidentiality_requirement": "high",
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "8x8 Single Sign-On (SSO) is a session and user authentication service that permits a user to use one set of login credentials, such as name and password, to access multiple 8x8 applications.\n⚠️ MFA-bypasses requiring prior knowledge of credentials will be treated with `MEDIUM` severity.",
+          "integrity_requirement": "high",
+          "max_severity": "none"
+        },
+        {
           "asset_identifier": "supersite.8x8.com",
           "asset_type": "URL",
           "availability_requirement": "low",
@@ -442597,6 +442586,17 @@
           "eligible_for_submission": false,
           "instruction": "",
           "integrity_requirement": "low",
+          "max_severity": "none"
+        },
+        {
+          "asset_identifier": "vcc-*.8x8.com",
+          "asset_type": "WILDCARD",
+          "availability_requirement": "high",
+          "confidentiality_requirement": "high",
+          "eligible_for_bounty": false,
+          "eligible_for_submission": false,
+          "instruction": "► Contact Center Agent Workspace:\n`./AGUI/login.php`\n► Configuration Manager:\n`./CM/login.php`\n\n⚠️ Latest version of software usually available on https://vcc-na30.8x8.com/\n⚠️ shareable Wallboard links are out of scope\n⚠️ Third-party websites implementing 8x8 chat solutions (outside of `*.8x8.com` domains) are out of scope",
+          "integrity_requirement": "high",
           "max_severity": "none"
         },
         {
@@ -467213,7 +467213,7 @@
     "name": "Instacart",
     "offers_bounties": true,
     "offers_swag": false,
-    "response_efficiency_percentage": 83,
+    "response_efficiency_percentage": 84,
     "submission_state": "open",
     "url": "https://hackerone.com/instacart",
     "website": "https://instacart.com",
