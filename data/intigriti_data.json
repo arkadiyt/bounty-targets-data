@@ -4860,100 +4860,177 @@
     }
   },
   {
-    "id": "406fd572-83b2-49de-9200-594c484d5bb9",
-    "name": "Het Parool",
-    "company_handle": "dpgm",
-    "handle": "hetparool",
-    "url": "https://www.intigriti.com/programs/dpgm/hetparool/detail",
+    "id": "e85b4b33-7785-43b5-a5aa-5bcd226688b4",
+    "name": "Here Technologies",
+    "company_handle": "heretechnologies",
+    "handle": "heretechnologies",
+    "url": "https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail",
     "status": "open",
     "confidentiality_level": "public",
     "tacRequired": false,
     "twoFactorRequired": false,
     "min_bounty": {
-      "value": 25,
+      "value": 0,
       "currency": "EUR"
     },
     "max_bounty": {
-      "value": 2200,
+      "value": 2000,
       "currency": "EUR"
     },
     "targets": {
       "in_scope": [
         {
-          "type": "url",
-          "endpoint": "myaccount.parool.nl",
+          "type": "ios",
+          "endpoint": "HERE WeGo iOS",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "android",
+          "endpoint": "HERE WeGo Android",
           "description": null,
           "impact": "Tier 2"
         },
         {
           "type": "url",
-          "endpoint": "shop.parool.nl",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.parool.nl",
-          "description": "excluding\n* parool.nl/service\n* parool.nl/inloggen\n* parool.nl/login\n* parool.nl/registreren",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.parool.nl/abonnementen",
+          "endpoint": "registry.service.api.platform.here.com",
           "description": null,
           "impact": "Tier 2"
         },
         {
           "type": "wildcard",
-          "endpoint": "*.parool.nl",
-          "description": "excluding abonnement.parool.nl",
+          "endpoint": "*.data.api.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.metrics.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.platform.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "search.hereapi.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "transit.hereapi.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "vector.hereapi.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "url",
+          "endpoint": "mobilitygraph.hereapi.com",
+          "description": "Including, but not limited to, following applications:\nhttps://predictor.mobilitygraph.hereapi.com/\nhttps://profile.mobilitygraph.hereapi.com/\nhttps://subscription.mobilitygraph.hereapi.com/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.router.hereapi.com",
+          "description": "Including, but not limited to, following applications:\nhttps://matrix.router.hereapi.com/\nhttps://subp-als.matrix.router.hereapi.com/v8/matrix\nhttps://transit.router.hereapi.com/\nhttps://intermodal.router.hereapi.com/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.subp-router.hereapi.com",
+          "description": "Including, but not limited to, following application:\nhttps://vip-als.subp-router.hereapi.com/",
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.hereapi.com",
+          "description": null,
           "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "actie.parool.nl",
-          "description": "SaaS platform - Report at https://qualifio.com/.well-known/security.txt",
-          "impact": "Out of scope"
         },
         {
           "type": "url",
-          "endpoint": "parool.nl/inloggen",
+          "endpoint": "account.api.here.com",
           "description": null,
-          "impact": "Out of scope"
+          "impact": "Tier 2"
         },
         {
           "type": "url",
-          "endpoint": "parool.nl/login",
+          "endpoint": "account.here.com",
           "description": null,
-          "impact": "Out of scope"
+          "impact": "Tier 2"
         },
         {
           "type": "url",
-          "endpoint": "parool.nl/registreren",
+          "endpoint": "listing.here.com",
           "description": null,
-          "impact": "Out of scope"
+          "impact": "Tier 2"
         },
         {
           "type": "url",
-          "endpoint": "parool.nl/service",
+          "endpoint": "mapcreator.here.com",
           "description": null,
-          "impact": "Out of scope"
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.scbe.api.here.com",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "wildcard",
+          "endpoint": "*.here.com",
+          "description": null,
+          "impact": "Tier 3"
         },
         {
           "type": "url",
-          "endpoint": "abonnement.parool.nl",
+          "endpoint": "xyz.api.here.com",
           "description": null,
-          "impact": "Out of scope"
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "api.naksha.here.com",
+          "description": null,
+          "impact": "Tier 3"
+        },
+        {
+          "type": "url",
+          "endpoint": "interactive.data.api.platform.here.com",
+          "description": null,
+          "impact": "Tier 3"
         },
         {
           "type": "other",
-          "endpoint": "SaaS Applications",
-          "description": "Vulnerabilities in the code or infrastructure of third-party SaaS platforms we use are out of scope and should be reported directly to the vendor.\n\nHowever, issues in those platforms that result from **our own configuration **(such as overly permissive access settings, exposed data, or insecure integrations we set up) are in scope.",
-          "impact": "Out of scope"
+          "endpoint": "Leaked/Compromised Employee Credentials",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "Leaked Service Credentials",
+          "description": null,
+          "impact": "Tier 2"
+        },
+        {
+          "type": "other",
+          "endpoint": "All other related services owned by HERE",
+          "description": null,
+          "impact": "Tier 3"
         }
-      ]
+      ],
+      "out_of_scope": []
     }
   },
   {
