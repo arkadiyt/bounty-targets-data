@@ -158,67 +158,6 @@
     }
   },
   {
-    "id": "30f445f7-ca4c-4130-9434-49add5c6ac74",
-    "name": "Algemeen Dagblad",
-    "company_handle": "dpgm",
-    "handle": "algemeendagblad",
-    "url": "https://www.intigriti.com/programs/dpgm/algemeendagblad/detail",
-    "status": "open",
-    "confidentiality_level": "public",
-    "tacRequired": false,
-    "twoFactorRequired": false,
-    "min_bounty": {
-      "value": 25,
-      "currency": "EUR"
-    },
-    "max_bounty": {
-      "value": 2200,
-      "currency": "EUR"
-    },
-    "targets": {
-      "in_scope": [
-        {
-          "type": "url",
-          "endpoint": "myaccount.ad.nl",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.ad.nl",
-          "description": "excluding\n* ad.nl/service\n* ad.nl/inloggen\n* ad.nl/login\n* ad.nl/registreren",
-          "impact": "Tier 2"
-        },
-        {
-          "type": "url",
-          "endpoint": "www.ad.nl/abonnementen",
-          "description": null,
-          "impact": "Tier 2"
-        },
-        {
-          "type": "wildcard",
-          "endpoint": "*.ad.nl",
-          "description": "excluding abonnement.ad.nl",
-          "impact": "Tier 3"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "type": "url",
-          "endpoint": "actie.ad.nl",
-          "description": "SaaS platform - Report at https://qualifio.com/.well-known/security.txt",
-          "impact": "Out of scope"
-        },
-        {
-          "type": "other",
-          "endpoint": "SaaS Applications",
-          "description": "Vulnerabilities in the code or infrastructure of third-party SaaS platforms we use are out of scope and should be reported directly to the vendor.\n\nHowever, issues in those platforms that result from **our own configuration **(such as overly permissive access settings, exposed data, or insecure integrations we set up) are in scope.",
-          "impact": "Out of scope"
-        }
-      ]
-    }
-  },
-  {
     "id": "611efbaa-333e-4b7c-a3c0-89665abd3fe3",
     "name": "Altera",
     "company_handle": "altera",
